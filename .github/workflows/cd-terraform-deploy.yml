@@ -199,7 +199,7 @@ jobs:
           always() &&
           steps.tf_apply.outcome != '' &&
           steps.tf_apply.outcome != 'skipped' &&
-          (inputs.auto_destroy != false || failure())
+          (inputs.auto_destroy != false)
         working-directory: ${{ env.TF_DIR }}
         run: |
           echo "================================================================="
