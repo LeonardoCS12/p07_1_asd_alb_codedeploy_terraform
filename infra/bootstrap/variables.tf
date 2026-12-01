@@ -5,7 +5,7 @@
 variable "aws_region" {
   type        = string
   description = "Región de AWS donde se alojarán el bucket S3 y la tabla DynamoDB"
-  default     = "us-east-1"
+  default     = "us-east-2"
 }
 
 variable "project_name" {
